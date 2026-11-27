@@ -73,12 +73,10 @@ O **RK2 (Heun)** entra como ponte didática entre Euler e RK4, para o RK4 não p
 
 ## Estado dos testes (boilerplate)
 
-Os experimentos práticos **ainda não foram feitos**. A apresentação tem espaços reservados para eles.
+Coleta feita em 2026-11-27 (Kp = 2, Ki = 4 mantidos): satura até 1,09 s (sim. 0,83 s), pico 3,43 V em 1,59 s (sim. 3,37 V em 1,47 s). Demonstração ao vivo (sem vídeo); ganhos não serão reajustados.
 
-- [ ] Montagem RC no Arduino e coleta de dados pela Serial (`data/arduino.csv`).
-- [ ] Ajuste final de Kp, Ki e Ts conforme o comportamento real.
-- [ ] Figura de sobreposição simulação (RK4) × medição real.
-- [ ] Vídeo curto da demonstração como plano B.
+- [x] Montagem RC no Arduino e coleta de dados pela Serial (`data/arduino.csv`).
+- [x] Figura de sobreposição simulação (RK4) × medição real.
 
 **Nunca inventar dados experimentais.** Enquanto um teste não tiver sido feito, o slide
 correspondente mostra um placeholder claramente marcado. Os resultados de simulação podem ser
@@ -90,7 +88,7 @@ gerados normalmente, porque dependem só do código.
 final/
 ├── CLAUDE.md
 ├── main.typ            # slides (typslides 1.4.0)
-├── config.typ          # flags dos testes (ex.: tem-dados-arduino) e helper de placeholder
+├── config.typ          # flag tem-dados-arduino e helper de placeholder
 ├── requirements.txt    # numpy, matplotlib, pytest, jupyter
 ├── README.md           # contexto (ECOM036), instalação e como reproduzir
 ├── ROTEIRO.md          # o que falar em cada slide, divisão da equipe, perguntas prováveis

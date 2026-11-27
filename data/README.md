@@ -18,11 +18,11 @@ t,v,u
 
 ## Como capturar
 
-1. Descarregar o capacitor (curto rápido) e gravar `arduino/pi_rc/pi_rc.ino`.
+1. Pôr `PLOTTER = false` no sketch e gravar `arduino/pi_rc/pi_rc.ino`.
 2. Fechar o Monitor Serial da IDE e, com a placa conectada:
    ```bash
    stty -F /dev/ttyACM0 115200 raw
-   cat /dev/ttyACM0 > data/arduino.csv   # Ctrl+C depois de ~5 s
+   cat /dev/ttyACM0 > data/arduino.csv   # Ctrl+C depois de ~10 s (5 s de descarga sem saída + ~5 s de dados)
    ```
    (ou copiar a saída do Monitor Serial a 115200 baud e colar no arquivo).
 3. Apagar linhas incompletas no começo/fim, se houver.

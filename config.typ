@@ -1,6 +1,5 @@
 // Flags dos testes práticos. Mude para true quando o material existir.
-#let tem-dados-arduino = false  // data/arduino.csv capturado e figures/rcpi_sim_vs_real.svg gerada
-#let tem-video-demo = false     // vídeo curto da demonstração (plano B)
+#let tem-dados-arduino = true  // data/arduino.csv capturado e figures/rcpi_sim_vs_real.svg gerada
 
 // Caixa tracejada para o que ainda não foi feito. Nunca inventar dados no lugar dela.
 #let placeholder(descricao, height: 6cm) = box(

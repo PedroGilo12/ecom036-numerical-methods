@@ -340,10 +340,16 @@
     placeholder(height: 7.5cm)[sobreposição da simulação RK4 com a medição real (`data/arduino.csv`). Gerada por `src/figuras.py` quando o teste for feito.]
   }
   #v(0.3cm)
-  #if tem-video-demo [
-    Vídeo da demonstração: #stress[A PREENCHER: link ou arquivo do vídeo].
-  ] else {
-    placeholder(height: 1.6cm)[vídeo curto da demonstração (plano B).]
+  #if tem-dados-arduino {
+    align(center, text(size: 17pt, table(
+      columns: 3,
+      stroke: none,
+      inset: (x: 14pt, y: 5pt),
+      table.header([], [*sai da saturação*], [*pico*]),
+      table.hline(stroke: 0.6pt),
+      [Arduino], [1,09 s], [3,43 V],
+      [RK4], [0,83 s], [3,37 V],
+    )))
   }
 ]
 
